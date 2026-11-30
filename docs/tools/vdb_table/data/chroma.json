@@ -149,7 +149,7 @@
     "comment": ""
   },
   "github_stars": {
-    "value": 29735,
+    "value": 29808,
     "source_url": "https://github.com/chroma-core/chroma",
     "comment": "",
     "value_90_days": 0
@@ -164,12 +164,12 @@
     "value": 8948550,
     "source_url": "https://pypi.org/project/chromadb/",
     "comment": "",
-    "value_90_days": 22829101
+    "value_90_days": 22851112
   },
   "npm_downloads": {
-    "value": 11910359,
+    "value": 12277956,
     "source_url": "https://www.npmjs.com/package/chromadb",
     "comment": "",
-    "value_90_days": 3499004
+    "value_90_days": 3656490
   }
 }

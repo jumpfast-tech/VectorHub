@@ -164,12 +164,12 @@
     "value": 783215,
     "source_url": "https://pypi.org/project/redisearch/",
     "comment": "",
-    "value_90_days": 40984
+    "value_90_days": 46676
   },
   "npm_downloads": {
-    "value": 572546981,
+    "value": 595433204,
     "source_url": "https://www.npmjs.com/package/@redis/search",
     "comment": "",
-    "value_90_days": 187040234
+    "value_90_days": 201530330
   }
 }

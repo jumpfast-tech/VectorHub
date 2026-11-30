@@ -164,12 +164,12 @@
     "value": 2119617,
     "source_url": "https://pypi.org/project/rockset/",
     "comment": "",
-    "value_90_days": 168958
+    "value_90_days": 165122
   },
   "npm_downloads": {
-    "value": 7615,
+    "value": 7852,
     "source_url": "https://www.npmjs.com/package/rockset",
     "comment": "",
-    "value_90_days": 3632
+    "value_90_days": 3567
   }
 }

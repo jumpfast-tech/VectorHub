@@ -149,7 +149,7 @@
     "comment": ""
   },
   "github_stars": {
-    "value": 11972,
+    "value": 12006,
     "source_url": "https://github.com/lancedb/lancedb",
     "comment": "",
     "value_90_days": 0
@@ -164,12 +164,12 @@
     "value": 508174,
     "source_url": "https://pypi.org/project/lancedb/",
     "comment": "",
-    "value_90_days": 22457834
+    "value_90_days": 21856571
   },
   "npm_downloads": {
-    "value": 1051431,
+    "value": 1056937,
     "source_url": "https://www.npmjs.com/package/@lancedb/vectordb-linux-x64-gnu",
     "comment": "",
-    "value_90_days": 149170
+    "value_90_days": 154567
   }
 }
