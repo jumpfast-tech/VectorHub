@@ -154,7 +154,7 @@
     "comment": "via Scalar Quantization of index"
   },
   "github_stars": {
-    "value": 35802,
+    "value": 35918,
     "source_url": "https://github.com/qdrant/qdrant",
     "comment": "",
     "value_90_days": 0
@@ -169,12 +169,12 @@
     "value": 3282740,
     "source_url": "https://pypi.org/project/qdrant-client/",
     "comment": "",
-    "value_90_days": 42806126
+    "value_90_days": 44499919
   },
   "npm_downloads": {
-    "value": 1400222,
+    "value": 1435699,
     "source_url": "https://www.npmjs.com/package/@qdrant/js-client-grpc",
     "comment": "",
-    "value_90_days": 566629
+    "value_90_days": 578437
   }
 }
