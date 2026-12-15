@@ -149,7 +149,7 @@
     "comment": ""
   },
   "github_stars": {
-    "value": 13808,
+    "value": 13842,
     "source_url": "https://github.com/neuml/txtai",
     "comment": "",
     "value_90_days": 0
@@ -164,12 +164,12 @@
     "value": 206843,
     "source_url": "https://pypi.org/project/txtai/",
     "comment": "",
-    "value_90_days": 48422
+    "value_90_days": 50948
   },
   "npm_downloads": {
-    "value": 5393,
+    "value": 5422,
     "source_url": "https://www.npmjs.com/package/txtai",
     "comment": "",
-    "value_90_days": 1138
+    "value_90_days": 1149
   }
 }

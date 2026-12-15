@@ -164,12 +164,12 @@
     "value": 119082,
     "source_url": "https://pypi.org/project/aperturedb/",
     "comment": "",
-    "value_90_days": 32387
+    "value_90_days": 31065
   },
   "npm_downloads": {
-    "value": 125845,
+    "value": 149792,
     "source_url": "https://www.npmjs.com/package/aperture",
     "comment": "",
-    "value_90_days": 72709
+    "value_90_days": 94147
   }
 }

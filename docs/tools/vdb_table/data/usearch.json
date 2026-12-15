@@ -149,7 +149,7 @@
     "comment": ""
   },
   "github_stars": {
-    "value": 4418,
+    "value": 4425,
     "source_url": "https://github.com/unum-cloud/usearch",
     "comment": "",
     "value_90_days": 0
@@ -164,12 +164,12 @@
     "value": 709042,
     "source_url": "https://pypi.org/project/usearch/",
     "comment": "",
-    "value_90_days": 2439439
+    "value_90_days": 2643194
   },
   "npm_downloads": {
-    "value": 1342601,
+    "value": 1430628,
     "source_url": "https://www.npmjs.com/package/usearch",
     "comment": "",
-    "value_90_days": 660365
+    "value_90_days": 707189
   }
 }
